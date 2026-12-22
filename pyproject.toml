@@ -18,12 +18,12 @@ members = ["apps/api", "packages/core", "packages/infrastructure"]
 [dependency-groups]
 dev = [
     "deptry>=0.25.1",
-    "httpx2>=2.16.2",
-    "import-linter>=2.17",
+    "httpx2>=2.18.1",
+    "import-linter>=2.18",
     "pyright>=1.1.414",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
-    "ruff>=0.17.6",
+    "ruff>=0.17.8",
 ]
 
 [tool.ruff]
